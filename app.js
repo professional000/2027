@@ -49,26 +49,41 @@ async function login() {
  await openApp();
 }
 
+
 async function signup() {
- const email = $('email').value.trim();
- const password = $('password').value;
+  const email = $('email').value.trim();
+  const password = $('password').value;
 
- if(password.length < 8)
-  return message('authMessage','Password குறைந்தது 8 எழுத்துகள் இருக்க வேண்டும்.');
+  if (password.length < 8) {
+    return message(
+      'authMessage',
+      'Password குறைந்தது 8 எழுத்துகள் இருக்க வேண்டும்.'
+    );
+  }
 
- const {data,error} = await supabase.auth.signUp({
-  email,password
- });
+  const { data, error } = await supabase.auth.signUp({
+    email,
+    password,
+    options: {
+      emailRedirectTo: 'https://professional000.github.io/2027/'
+    }
+  });
 
- if(error) return message('authMessage',error.message);
+  if (error) {
+    return message('authMessage', error.message);
+  }
 
- if(data.session) {
-  user = data.user;
-  await openApp();
- } else {
-  message('authMessage','Email confirmation வந்தால் verify செய்து Login செய்யவும்.');
- }
+  if (data.session) {
+    user = data.user;
+    await openApp();
+  } else {
+    message(
+      'authMessage',
+      'Gmail Confirmation Link-ஐ திறந்து Email Verify செய்யுங்கள்.'
+    );
+  }
 }
+
 
 async function openApp() {
  $('loginBox').hidden = true;
