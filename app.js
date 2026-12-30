@@ -3,7 +3,7 @@ import { createClient } from
 'https://esm.sh/@supabase/supabase-js@2';
 
 const SUPABASE_URL =
-'https://gdvfepcolqvynehmjwcf.supabase.co';
+'https://bdscfyxdafggzlpnzbql.supabase.co';
 
 // உன்னுடைய Publishable Key-ஐ இங்கே paste செய்.
 const SUPABASE_KEY = 'sb_publishable_6sUqNHg5oY7OcGTFgVL5OQ_DZeB3WEe';
