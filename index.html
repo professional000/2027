@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1b">
+  <title>My 2027 Private Diary</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">✦</div>
+    <div>
+      <h3>MY 2027 DIARY</h3>
+      <small>என் நினைவுகள் ❤️</small>
+    </div>
+    <button id="settingsBtn">⚙️</button>
+  </header>
+
+  <section id="loginBox" class="panel">
+    <h1>Welcome Back ❤️</h1>
+    <p>உன்னுடைய தனிப்பட்ட Diary</p>
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">LOGIN</button>
+    <button id="signupBtn" class="secondary">CREATE ACCOUNT</button>
+    <p id="authMessage"></p>
+  </section>
+
+  <main id="app" hidden>
+    <section class="hero panel">
+      <div>
+        <small>YOUR MEMORIES</small>
+        <h1>2027 Diary</h1>
+        <p id="todayText"></p>
+        <button id="todayBtn">Today's Diary ✍️</button>
+      </div>
+      <img id="homePhoto" alt="My photo">
+    </section>
+
+    <section class="panel">
+      <div class="monthHeader">
+        <button id="prevMonth">❮</button>
+        <h2 id="monthTitle"></h2>
+        <button id="nextMonth">❯</button>
+      </div>
+      <div class="weekdays">
+        <span>Sun</span><span>Mon</span><span>Tue</span>
+        <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div id="calendar" class="calendar"></div>
+    </section>
+
+    <section class="quick">
+      <button data-page="diary">📖<br>Diary</button>
+      <button data-page="holidays">🇮🇳<br>Holidays</button>
+      <button data-page="rasi">♈<br>Rasi Palan</button>
+      <button data-page="panchangam">🌙<br>Panchangam</button>
+    </section>
+
+    <section id="diaryPanel" class="panel">
+      <h2>My Diary ✍️</h2>
+      <label>Date</label>
+      <input type="date" id="entryDate" min="2027-01-01" max="2027-12-31">
+
+      <label>Mood</label>
+      <select id="mood">
+        <option value="">Choose Mood</option>
+        <option>😊 Happy</option>
+        <option>🥰 Loved</option>
+        <option>😌 Peaceful</option>
+        <option>😔 Sad</option>
+        <option>🔥 Motivated</option>
+      </select>
+
+      <label>Your Memories</label>
+      <textarea id="note" rows="6" placeholder="இன்றைய நினைவுகளை எழுது..."></textarea>
+
+      <label>Photos (Maximum 4)</label>
+      <input type="file" id="photos" accept="image/*" multiple>
+      <div id="photoPreview"></div>
+
+      <button id="saveBtn">SAVE DIARY 💜</button>
+      <button id="deleteBtn" class="danger">DELETE ENTRY</button>
+      <p id="saveMessage"></p>
+    </section>
+
+    <section id="infoPanel" class="panel" hidden></section>
+
+    <section class="panel">
+      <h3>Personal Settings ⚙️</h3>
+      <label>Upload Logo</label>
+      <input type="file" id="logoUpload" accept="image/*">
+      <label>Home Photo</label>
+      <input type="file" id="homeUpload" accept="image/*">
+      <label>Month Background</label>
+      <select id="backgroundMonth"></select>
+      <input type="file" id="backgroundUpload" accept="image/*">
+    </section>
+
+    <button id="logoutBtn" class="secondary">LOGOUT</button>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
