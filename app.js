@@ -5,7 +5,6 @@ import { createClient } from
 const SUPABASE_URL =
 'https://bdscfyxdafggzlpnzbql.supabase.co';
 
-// உன்னுடைய Publishable Key-ஐ இங்கே paste செய்.
 const SUPABASE_KEY = 'sb_publishable_6sUqNHg5oY7OcGTFgVL5OQ_DZeB3WEe';
 
 const supabase = createClient(SUPABASE_URL,SUPABASE_KEY);
