@@ -1,0 +1,11 @@
+{
+  "name": "My 2027 Private Diary",
+  "short_name": "My Diary",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0915",
+  "theme_color": "#100b1b",
+  "description": "My personal 2027 diary calendar",
+  "icons": []
+}
